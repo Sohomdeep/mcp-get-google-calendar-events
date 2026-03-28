@@ -1,0 +1,19 @@
+{
+  "name": "get-google-calendar-events",
+  "version": "1.0.0",
+  "description": "Get google calendar events through MCP server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.3",
+    "dotenv": "^16.5.0",
+    "googleapis": "^150.0.1",
+    "zod": "^3.25.64"
+  }
+}
